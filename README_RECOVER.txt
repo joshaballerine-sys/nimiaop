@@ -1,0 +1,1 @@
+Project directory missing. Please ask the assistant to regenerate the full source.
